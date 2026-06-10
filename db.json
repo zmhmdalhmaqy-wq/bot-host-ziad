@@ -1,0 +1,88 @@
+{
+  "users": {
+    "admin@ziadhost.com": {
+      "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "is_admin": true,
+      "created_at": "2026-06-10 21:05:38.224066",
+      "max_servers": 999999,
+      "expiry_days": 3650,
+      "last_login": null,
+      "telegram_id": null,
+      "api_key": null,
+      "storage_limit": 10240000,
+      "plan": "admin"
+    },
+    "mmm@gmail.com": {
+      "password": "4378c5895e7ade691792a8bbed89dbfcbea257a8949a3b1132a875e67aa45583",
+      "is_admin": false,
+      "created_at": "2026-06-10 21:06:53.371976",
+      "max_servers": 5,
+      "expiry_days": 365,
+      "last_login": "2026-06-10 21:17:42.018724",
+      "telegram_id": null,
+      "api_key": null,
+      "storage_limit": 102400,
+      "plan": "basic"
+    }
+  },
+  "servers": {
+    "mmm_at_gmail_dot_com_myserver_1781125643": {
+      "name": "my server",
+      "owner": "mmm@gmail.com",
+      "path": "/tmp/server_hub/USERS/mmm_at_gmail_dot_com/SERVERS/mmm_at_gmail_dot_com_myserver_1781125643",
+      "type": "Python",
+      "status": "Running",
+      "created_at": "2026-06-10 21:07:23.519318",
+      "startup_file": "main.py",
+      "pid": 4363,
+      "port": 8100,
+      "plan": "basic",
+      "storage_limit": 102400,
+      "ram_limit": 512,
+      "cpu_limit": 0.5,
+      "start_time": 1781126378.2302148
+    },
+    "mmm_at_gmail_dot_com_kk_1781126290": {
+      "name": "kk",
+      "owner": "mmm@gmail.com",
+      "path": "/tmp/server_hub/USERS/mmm_at_gmail_dot_com/SERVERS/mmm_at_gmail_dot_com_kk_1781126290",
+      "type": "Python",
+      "status": "Stopped",
+      "created_at": "2026-06-10 21:18:10.063297",
+      "startup_file": "",
+      "pid": null,
+      "port": 8101,
+      "plan": "basic",
+      "storage_limit": 102400,
+      "ram_limit": 512,
+      "cpu_limit": 0.5
+    }
+  },
+  "logs": [],
+  "plans": {
+    "basic": {
+      "name": "أساسية",
+      "storage": 102400,
+      "ram": 512,
+      "cpu": 0.5,
+      "max_servers": 5,
+      "price": 0
+    },
+    "premium": {
+      "name": "احترافية",
+      "storage": 512000,
+      "ram": 2048,
+      "cpu": 1.5,
+      "max_servers": 15,
+      "price": 9.99
+    },
+    "ultimate": {
+      "name": "أسطورية",
+      "storage": 2048000,
+      "ram": 8192,
+      "cpu": 4,
+      "max_servers": 30,
+      "price": 24.99
+    }
+  }
+}
